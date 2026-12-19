@@ -1,0 +1,4476 @@
+[
+ {
+  "appid": 251570,
+  "name": "7 Days to Die",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Инди",
+   "Симулятор",
+   "Стратегия",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP",
+   "Локально"
+  ],
+  "tags": [
+   "Исследование",
+   "Строительство",
+   "Открытый мир",
+   "Зомби"
+  ],
+  "price": "825 ₽",
+  "rating": 87.2,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623"
+ },
+ {
+  "appid": 1222700,
+  "name": "A Way Out",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Инди"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная"
+  ],
+  "price": "$29.99",
+  "rating": 87.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222700/header.jpg?t=1777323433"
+ },
+ {
+  "appid": 1466860,
+  "name": "Age of Empires IV: Anniversary Edition",
+  "genres": [
+   "Стратегия"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Строительство",
+   "Открытый мир"
+  ],
+  "price": "$39.99",
+  "rating": 85.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/header.jpg?t=1794937680"
+ },
+ {
+  "appid": 214490,
+  "name": "Alien: Isolation",
+  "genres": [
+   "Экшен",
+   "Хоррор"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Хардкорная",
+   "Научная фантастика",
+   "Стелс",
+   "Космос"
+  ],
+  "price": "$39.99",
+  "rating": 92.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214490/header.jpg?t=1793034411"
+ },
+ {
+  "appid": 57300,
+  "name": "Amnesia: The Dark Descent",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Инди",
+   "Головоломка"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование",
+   "Стелс"
+  ],
+  "price": "142 ₽",
+  "rating": 95.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57300/header.jpg?t=1751032707"
+ },
+ {
+  "appid": 945360,
+  "name": "Among Us",
+  "genres": [
+   "Выживание",
+   "Казуальная"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP",
+   "Локально"
+  ],
+  "tags": [
+   "Смешная",
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "225 ₽",
+  "rating": 92.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945360/d611f3f87743b5121532023b1d3ee2dd0e96e772/header.jpg?t=1793821899"
+ },
+ {
+  "appid": 813230,
+  "name": "ANIMAL WELL",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Инди",
+   "Головоломка",
+   "Платформер",
+   "Метроидвания"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Расслабляющая",
+   "Исследование",
+   "Пиксельная графика",
+   "Детектив"
+  ],
+  "price": "999 ₽",
+  "rating": 95.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/header.jpg?t=1788379439"
+ },
+ {
+  "appid": 1172470,
+  "name": "Apex Legends™",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Шутер"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная",
+   "Научная фантастика"
+  ],
+  "price": "Бесплатно",
+  "rating": 67.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/4219c147f1e094297c726d537518babba7f3ae2d/header.jpg?t=1794958367"
+ },
+ {
+  "appid": 2399830,
+  "name": "ARK: Survival Ascended",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Инди",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP",
+   "Локально"
+  ],
+  "tags": [
+   "Строительство",
+   "Открытый мир",
+   "Фэнтези",
+   "Научная фантастика"
+  ],
+  "price": "1055 ₽",
+  "rating": 60.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1793226168"
+ },
+ {
+  "appid": 346110,
+  "name": "ARK: Survival Evolved",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Инди",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Строительство",
+   "Открытый мир",
+   "Научная фантастика"
+  ],
+  "price": "550 ₽",
+  "rating": 83.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346110/header.jpg?t=1793226330"
+ },
+ {
+  "appid": 107410,
+  "name": "Arma 3",
+  "genres": [
+   "Экшен",
+   "Симулятор",
+   "Стратегия",
+   "Шутер"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP",
+   "Локально"
+  ],
+  "tags": [
+   "Открытый мир"
+  ],
+  "price": "1690 ₽",
+  "rating": 90.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/107410/header.jpg?t=1786458620"
+ },
+ {
+  "appid": 244210,
+  "name": "Assetto Corsa",
+  "genres": [
+   "Инди",
+   "Симулятор",
+   "Гонки",
+   "Спорт"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Открытый мир"
+  ],
+  "price": "710 ₽",
+  "rating": 92.7,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244210/header.jpg?t=1793288663"
+ },
+ {
+  "appid": 361420,
+  "name": "ASTRONEER",
+  "genres": [
+   "Приключение",
+   "Инди",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Исследование",
+   "Строительство",
+   "Открытый мир",
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "110 ₽",
+  "rating": 92.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557"
+ },
+ {
+  "appid": 924970,
+  "name": "Back 4 Blood",
+  "genres": [
+   "Экшен",
+   "Хоррор",
+   "Шутер"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Зомби"
+  ],
+  "price": "$59.99",
+  "rating": 69.2,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/924970/header.jpg?t=1793901590"
+ },
+ {
+  "appid": 2379780,
+  "name": "Balatro",
+  "genres": [
+   "Инди",
+   "Стратегия",
+   "Казуальная",
+   "Рогалик"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Расслабляющая",
+   "Пиксельная графика"
+  ],
+  "price": "610 ₽",
+  "rating": 97.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/7a85430784e4d613cdb0547414d8cf16ffa45747/header.jpg?t=1790693638"
+ },
+ {
+  "appid": 1086940,
+  "name": "Baldur's Gate 3",
+  "genres": [
+   "Приключение",
+   "RPG",
+   "Стратегия"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Сюжетная",
+   "Фэнтези"
+  ],
+  "price": "1999 ₽",
+  "rating": 96.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040"
+ },
+ {
+  "appid": 602960,
+  "name": "Barotrauma",
+  "genres": [
+   "Экшен",
+   "Хоррор",
+   "Инди",
+   "Симулятор",
+   "Стратегия",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Научная фантастика"
+  ],
+  "price": "750 ₽",
+  "rating": 94.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/0ca63d888fb17c76fdff740d4baa64744d51463b/header_alt_assets_23.jpg?t=1796221614"
+ },
+ {
+  "appid": 284160,
+  "name": "BeamNG.drive",
+  "genres": [
+   "Симулятор",
+   "Гонки"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Смешная",
+   "Исследование",
+   "Открытый мир"
+  ],
+  "price": "880 ₽",
+  "rating": 97.2,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1797333371"
+ },
+ {
+  "appid": 2358720,
+  "name": "Black Myth: Wukong",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Хардкорная",
+   "Открытый мир",
+   "Фэнтези"
+  ],
+  "price": "3599 ₽",
+  "rating": 96.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605"
+ },
+ {
+  "appid": 1569580,
+  "name": "Blue Prince",
+  "genres": [
+   "Приключение",
+   "Инди",
+   "Стратегия",
+   "Головоломка",
+   "Рогалик"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование",
+   "Детектив"
+  ],
+  "price": "1100 ₽",
+  "rating": 87.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/879ac248a3b548a6bbc32771b950756378e7e922/header.jpg?t=1794319403"
+ },
+ {
+  "appid": 291550,
+  "name": "Brawlhalla",
+  "genres": [
+   "Экшен",
+   "Инди",
+   "Платформер",
+   "Казуальная",
+   "Файтинг"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Фэнтези"
+  ],
+  "price": "Бесплатно",
+  "rating": 79.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/7245c29fd18d60653b045b58de68aa8c4e097b1c/header_alt_assets_14.jpg?t=1796849878"
+ },
+ {
+  "appid": 738520,
+  "name": "Breathedge",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Инди",
+   "Симулятор",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Исследование",
+   "Строительство",
+   "Открытый мир",
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "990 ₽",
+  "rating": 82.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/738520/header.jpg?t=1788188445"
+ },
+ {
+  "appid": 2835570,
+  "name": "Buckshot Roulette",
+  "genres": [
+   "Экшен",
+   "Хоррор",
+   "Инди",
+   "Симулятор",
+   "Стратегия"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [],
+  "price": "49 ₽",
+  "rating": 95.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/header.jpg?t=1783085442"
+ },
+ {
+  "appid": 3483740,
+  "name": "Cast n Chill",
+  "genres": [
+   "RPG",
+   "Инди",
+   "Симулятор",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Расслабляющая",
+   "Пиксельная графика"
+  ],
+  "price": "550 ₽",
+  "rating": null,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3483740/b3861b297ccb9284cd066c91f57b8b97b8e9fa91/header.jpg?t=1794601440"
+ },
+ {
+  "appid": 204360,
+  "name": "Castle Crashers®",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Инди",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "499 ₽",
+  "rating": 96.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204360/header.jpg?t=1764096331"
+ },
+ {
+  "appid": 504230,
+  "name": "Celeste",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Инди",
+   "Платформер"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Хардкорная",
+   "Исследование",
+   "Пиксельная графика"
+  ],
+  "price": "849 ₽",
+  "rating": 97.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/header.jpg?t=1714089525"
+ },
+ {
+  "appid": 1931770,
+  "name": "Chants of Sennaar",
+  "genres": [
+   "Приключение",
+   "Инди",
+   "Головоломка"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Расслабляющая",
+   "Исследование",
+   "Детектив",
+   "Стелс"
+  ],
+  "price": "999 ₽",
+  "rating": 98.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/header.jpg?t=1774006124"
+ },
+ {
+  "appid": 255710,
+  "name": "Cities: Skylines",
+  "genres": [
+   "Симулятор",
+   "Стратегия"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Смешная",
+   "Строительство"
+  ],
+  "price": "1759 ₽",
+  "rating": 92.7,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/255710/header.jpg?t=1796738892"
+ },
+ {
+  "appid": 949230,
+  "name": "Cities: Skylines II",
+  "genres": [
+   "Симулятор",
+   "Стратегия"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Расслабляющая",
+   "Строительство",
+   "Открытый мир"
+  ],
+  "price": "3049 ₽",
+  "rating": 58.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/e29ff9d2449ba66883e235121188738449615fa8/header_alt_assets_10_russian.jpg?t=1796220173"
+ },
+ {
+  "appid": 914800,
+  "name": "Coffee Talk",
+  "genres": [
+   "Приключение",
+   "Инди",
+   "Казуальная",
+   "Визуальная новелла"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Расслабляющая",
+   "Пиксельная графика",
+   "Фэнтези"
+  ],
+  "price": "245 ₽",
+  "rating": null,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914800/header.jpg?t=1789739649"
+ },
+ {
+  "appid": 2881650,
+  "name": "Content Warning",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Инди",
+   "Рогалик"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Смешная",
+   "Исследование",
+   "Детектив"
+  ],
+  "price": "339 ₽",
+  "rating": 92.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881650/header.jpg?t=1785137321"
+ },
+ {
+  "appid": 1621690,
+  "name": "Core Keeper",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Инди",
+   "Симулятор",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Исследование",
+   "Строительство",
+   "Открытый мир",
+   "Пиксельная графика"
+  ],
+  "price": "710 ₽",
+  "rating": 92.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/header.jpg?t=1796725517"
+ },
+ {
+  "appid": 730,
+  "name": "Counter-Strike 2",
+  "genres": [
+   "Экшен",
+   "Шутер"
+  ],
+  "modes": [
+   "Онлайн"
+  ],
+  "tags": [
+   "Хардкорная"
+  ],
+  "price": "Бесплатно",
+  "rating": 85.7,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
+ },
+ {
+  "appid": 1158310,
+  "name": "Crusader Kings III",
+  "genres": [
+   "RPG",
+   "Симулятор",
+   "Стратегия"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [],
+  "price": "3049 ₽",
+  "rating": 88.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1796026637"
+ },
+ {
+  "appid": 1313140,
+  "name": "Cult of the Lamb",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Инди",
+   "Стратегия",
+   "Рогалик"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Смешная",
+   "Строительство",
+   "Фэнтези"
+  ],
+  "price": "699 ₽",
+  "rating": 95.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/19f32bb477a6e9d058e05193b4e282149bd70644/header.jpg?t=1786554901"
+ },
+ {
+  "appid": 268910,
+  "name": "Cuphead",
+  "genres": [
+   "Экшен",
+   "Инди",
+   "Платформер"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Смешная"
+  ],
+  "price": "419 ₽",
+  "rating": 96.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg?t=1709068852"
+ },
+ {
+  "appid": 1091500,
+  "name": "Cyberpunk 2077",
+  "genres": [
+   "RPG",
+   "Шутер"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование",
+   "Открытый мир",
+   "Научная фантастика"
+  ],
+  "price": "$59.99",
+  "rating": 87.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878"
+ },
+ {
+  "appid": 413410,
+  "name": "Danganronpa: Trigger Happy Havoc",
+  "genres": [
+   "Приключение",
+   "Хоррор",
+   "Визуальная новелла"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Смешная",
+   "Исследование",
+   "Детектив"
+  ],
+  "price": "782 ₽",
+  "rating": null,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413410/header.jpg?t=1781085607"
+ },
+ {
+  "appid": 374320,
+  "name": "DARK SOULS™ III",
+  "genres": [
+   "Экшен",
+   "RPG"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Хардкорная",
+   "Исследование",
+   "Открытый мир"
+  ],
+  "price": "2399 ₽",
+  "rating": 94.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/header.jpg?t=1748630784"
+ },
+ {
+  "appid": 221100,
+  "name": "DayZ",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Выживание",
+   "Шутер",
+   "MMO"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Открытый мир",
+   "Зомби"
+  ],
+  "price": "2790 ₽",
+  "rating": 78.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg?t=1792059745"
+ },
+ {
+  "appid": 381210,
+  "name": "Dead by Daylight",
+  "genres": [
+   "Экшен",
+   "Хоррор",
+   "Выживание"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Хардкорная",
+   "Смешная",
+   "Стелс"
+  ],
+  "price": "$7.99",
+  "rating": 78.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952"
+ },
+ {
+  "appid": 588650,
+  "name": "Dead Cells",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Инди",
+   "Рогалик",
+   "Метроидвания"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Хардкорная",
+   "Смешная",
+   "Пиксельная графика"
+  ],
+  "price": "249 ₽",
+  "rating": 97.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg?t=1796953849"
+ },
+ {
+  "appid": 1693980,
+  "name": "Dead Space",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Шутер"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "$59.99",
+  "rating": 90.7,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/header.jpg?t=1777396576"
+ },
+ {
+  "appid": 1422450,
+  "name": "Deadlock",
+  "genres": [
+   "Экшен",
+   "Шутер"
+  ],
+  "modes": [
+   "Онлайн"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "Цена в Steam",
+  "rating": null,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg?t=1790716179"
+ },
+ {
+  "appid": 548430,
+  "name": "Deep Rock Galactic",
+  "genres": [
+   "Экшен",
+   "Шутер"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Исследование",
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "323 ₽",
+  "rating": 97.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/e3e8d34827dc0fcf6f65fc96f98ab750fe3f663c/header_alt_assets_31_russian.jpg?t=1796390924"
+ },
+ {
+  "appid": 1671210,
+  "name": "DELTARUNE",
+  "genres": [
+   "RPG",
+   "Инди"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Сюжетная",
+   "Смешная",
+   "Пиксельная графика",
+   "Фэнтези",
+   "Детектив"
+  ],
+  "price": "1099 ₽",
+  "rating": 98.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671210/7ccda5b1631d2e60cc756a3271e845dbb9168821/header.jpg?t=1782314340"
+ },
+ {
+  "appid": 1929610,
+  "name": "Demonologist",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Инди"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Детектив"
+  ],
+  "price": "$19.99",
+  "rating": 85.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929610/header.jpg?t=1793873283"
+ },
+ {
+  "appid": 214340,
+  "name": "Deponia",
+  "genres": [
+   "Приключение",
+   "Инди",
+   "Головоломка"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Сюжетная",
+   "Смешная",
+   "Научная фантастика"
+  ],
+  "price": "359 ₽",
+  "rating": 87.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1793896446"
+ },
+ {
+  "appid": 1085660,
+  "name": "Destiny 2",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Шутер"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Открытый мир",
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "Бесплатно",
+  "rating": 78.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/0ccf0dc0a8c4ec078db7ab99ddc820b2fa884441/header.jpg?t=1781815889"
+ },
+ {
+  "appid": 1274570,
+  "name": "DEVOUR",
+  "genres": [
+   "Хоррор",
+   "Инди",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Хардкорная",
+   "Стелс"
+  ],
+  "price": "385 ₽",
+  "rating": 90.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1274570/bb90f9fa36e4c35a5f28cdc38cf75b3eb5c39032/header.jpg?t=1765533474"
+ },
+ {
+  "appid": 632470,
+  "name": "Disco Elysium - The Final Cut",
+  "genres": [
+   "RPG"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Смешная",
+   "Исследование",
+   "Открытый мир",
+   "Детектив"
+  ],
+  "price": "1550 ₽",
+  "rating": 92.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/816ea59d6d8ac525f79a07c3a7afa94eddb3437c/header.jpg?t=1780913406"
+ },
+ {
+  "appid": 230230,
+  "name": "Divinity: Original Sin (Classic)",
+  "genres": [
+   "Приключение",
+   "RPG",
+   "Инди",
+   "Стратегия"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Открытый мир",
+   "Фэнтези"
+  ],
+  "price": "Цена в Steam",
+  "rating": 91.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230230/header.jpg?t=1765504651"
+ },
+ {
+  "appid": 373420,
+  "name": "Divinity: Original Sin - Enhanced Edition",
+  "genres": [
+   "Приключение",
+   "RPG",
+   "Инди",
+   "Стратегия"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Сюжетная",
+   "Открытый мир",
+   "Фэнтези"
+  ],
+  "price": "699 ₽",
+  "rating": 88.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/373420/header.jpg?t=1765505119"
+ },
+ {
+  "appid": 435150,
+  "name": "Divinity: Original Sin 2 - Definitive Edition",
+  "genres": [
+   "Приключение",
+   "RPG",
+   "Стратегия"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Сюжетная",
+   "Смешная",
+   "Исследование",
+   "Фэнтези"
+  ],
+  "price": "799 ₽",
+  "rating": 95.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/435150/3f6ee788cb01bd65097c52399d536eb424b4876f/header.jpg?t=1765811123"
+ },
+ {
+  "appid": 322330,
+  "name": "Don't Starve Together",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Инди",
+   "Симулятор",
+   "Стратегия",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP",
+   "Локально"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Хардкорная",
+   "Смешная",
+   "Открытый мир"
+  ],
+  "price": "349 ₽",
+  "rating": 94.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/51e5f44e4e38ce02a985687df4fdc8feb678219b/header.jpg?t=1793044716"
+ },
+ {
+  "appid": 570,
+  "name": "Dota 2",
+  "genres": [
+   "Экшен",
+   "Стратегия"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Фэнтези"
+  ],
+  "price": "Бесплатно",
+  "rating": 80.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592"
+ },
+ {
+  "appid": 239140,
+  "name": "Dying Light",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "RPG",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Сюжетная",
+   "Открытый мир",
+   "Стелс",
+   "Зомби"
+  ],
+  "price": "$2.49",
+  "rating": 95.2,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/9d1b810b85ae46a0acbdfddf583ccbb81271183e/header.jpg?t=1793627304"
+ },
+ {
+  "appid": 534380,
+  "name": "Dying Light 2 Stay Human: Reloaded Edition",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "RPG",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Исследование",
+   "Открытый мир",
+   "Зомби"
+  ],
+  "price": "$5.99",
+  "rating": 79.2,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg?t=1796909649"
+ },
+ {
+  "appid": 2195250,
+  "name": "EA SPORTS FC™ 24",
+  "genres": [
+   "Симулятор",
+   "Спорт"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [],
+  "price": "Цена в Steam",
+  "rating": 57.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2195250/header.jpg?t=1752167366"
+ },
+ {
+  "appid": 1245620,
+  "name": "ELDEN RING",
+  "genres": [
+   "Экшен",
+   "RPG"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Хардкорная",
+   "Открытый мир",
+   "Фэнтези"
+  ],
+  "price": "3599 ₽",
+  "rating": 93.2,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043"
+ },
+ {
+  "appid": 359320,
+  "name": "Elite Dangerous",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Симулятор",
+   "Стратегия",
+   "MMO"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Исследование",
+   "Открытый мир",
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "$4.99",
+  "rating": 76.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359320/header.jpg?t=1759842966"
+ },
+ {
+  "appid": 311690,
+  "name": "Enter the Gungeon",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Инди",
+   "Рогалик"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Онлайн"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Смешная",
+   "Пиксельная графика"
+  ],
+  "price": "550 ₽",
+  "rating": 95.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/471d245bd8a37011c16852694342e5ad2d8a4667/header.jpg?t=1779733990"
+ },
+ {
+  "appid": 1435790,
+  "name": "Escape Simulator",
+  "genres": [
+   "Приключение",
+   "Инди",
+   "Симулятор",
+   "Головоломка",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Сюжетная",
+   "Исследование",
+   "Детектив"
+  ],
+  "price": "399 ₽",
+  "rating": 94.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1435790/d151a5d01f3889e77631fd6a0a3ceb7802c791c3/header_alt_assets_22.jpg?t=1797029606"
+ },
+ {
+  "appid": 227300,
+  "name": "Euro Truck Simulator 2",
+  "genres": [
+   "Инди",
+   "Симулятор"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Расслабляющая",
+   "Исследование",
+   "Открытый мир"
+  ],
+  "price": "1269 ₽",
+  "rating": 97.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380"
+ },
+ {
+  "appid": 8500,
+  "name": "EVE Online",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Симулятор",
+   "Стратегия",
+   "MMO"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Исследование",
+   "Открытый мир",
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "Бесплатно",
+  "rating": 73.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/fed1ea9b01dd6564101518a5201740fb44929fb4/header.jpg?t=1794836994"
+ },
+ {
+  "appid": 427520,
+  "name": "Factorio",
+  "genres": [
+   "Инди",
+   "Симулятор",
+   "Стратегия",
+   "Выживание",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Строительство",
+   "Открытый мир",
+   "Пиксельная графика"
+  ],
+  "price": "1200 ₽",
+  "rating": 97.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ab9a2df0a77caebde20dc45adc021de8cdcf7cc5/header.jpg?t=1792752343"
+ },
+ {
+  "appid": 1097150,
+  "name": "Fall Guys",
+  "genres": [
+   "Экшен",
+   "Инди",
+   "Платформер",
+   "Спорт",
+   "MMO",
+   "Казуальная"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Смешная"
+  ],
+  "price": "Цена в Steam",
+  "rating": 81.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097150/header.jpg?t=1698763175"
+ },
+ {
+  "appid": 377160,
+  "name": "Fallout 4",
+  "genres": [
+   "Приключение",
+   "RPG",
+   "Шутер"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование",
+   "Открытый мир",
+   "Научная фантастика"
+  ],
+  "price": "$19.99",
+  "rating": 81.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg?t=1786648137"
+ },
+ {
+  "appid": 39210,
+  "name": "FINAL FANTASY XIV Online",
+  "genres": [
+   "RPG",
+   "MMO"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование",
+   "Открытый мир",
+   "Фэнтези"
+  ],
+  "price": "$19.99",
+  "rating": 86.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/39210/header.jpg?t=1796009269"
+ },
+ {
+  "appid": 383870,
+  "name": "Firewatch",
+  "genres": [
+   "Приключение",
+   "Инди"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Смешная",
+   "Исследование",
+   "Открытый мир",
+   "Детектив"
+  ],
+  "price": "710 ₽",
+  "rating": 90.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383870/41a7d0ff4c2dab4ed69c53c9a29c931e6f62948d/header.jpg?t=1755789801"
+ },
+ {
+  "appid": 1551360,
+  "name": "Forza Horizon 5",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Симулятор",
+   "Гонки"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Исследование",
+   "Открытый мир"
+  ],
+  "price": "$59.99",
+  "rating": 89.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg?t=1788546569"
+ },
+ {
+  "appid": 212680,
+  "name": "FTL: Faster Than Light",
+  "genres": [
+   "Инди",
+   "Симулятор",
+   "Стратегия",
+   "Рогалик"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Пиксельная графика",
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "385 ₽",
+  "rating": 94.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/212680/f21426ac9ad51338fa33becce88984758e07c38b/header.jpg?t=1748969356"
+ },
+ {
+  "appid": 285900,
+  "name": "Gang Beasts",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Инди",
+   "Симулятор",
+   "Казуальная"
+  ],
+  "modes": [
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "849 ₽",
+  "rating": 86.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/285900/header.jpg?t=1780410654"
+ },
+ {
+  "appid": 431240,
+  "name": "Golf With Your Friends",
+  "genres": [
+   "Инди",
+   "Спорт",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "$1.49",
+  "rating": 88.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431240/header.jpg?t=1789740480"
+ },
+ {
+  "appid": 1568590,
+  "name": "Goose Goose Duck",
+  "genres": [
+   "Экшен",
+   "Инди",
+   "Стратегия",
+   "Казуальная"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "Бесплатно",
+  "rating": null,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568590/header.jpg?t=1797366731"
+ },
+ {
+  "appid": 271590,
+  "name": "Grand Theft Auto V Legacy",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Шутер"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Смешная",
+   "Открытый мир"
+  ],
+  "price": "Цена в Steam",
+  "rating": 87.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725"
+ },
+ {
+  "appid": 815370,
+  "name": "Green Hell",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Инди",
+   "Симулятор",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Исследование",
+   "Строительство",
+   "Открытый мир"
+  ],
+  "price": "$2.49",
+  "rating": 84.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/header.jpg?t=1783077147"
+ },
+ {
+  "appid": 1170880,
+  "name": "Grimm's Hollow",
+  "genres": [
+   "Приключение",
+   "RPG",
+   "Инди"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Пиксельная графика"
+  ],
+  "price": "Бесплатно",
+  "rating": 98.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170880/header.jpg?t=1630243141"
+ },
+ {
+  "appid": 962130,
+  "name": "Grounded",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Смешная",
+   "Исследование",
+   "Строительство",
+   "Открытый мир"
+  ],
+  "price": "$39.99",
+  "rating": 90.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/962130/header.jpg?t=1768264530"
+ },
+ {
+  "appid": 493520,
+  "name": "GTFO",
+  "genres": [
+   "Экшен",
+   "Хоррор",
+   "Шутер"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Хардкорная",
+   "Стелс",
+   "Зомби"
+  ],
+  "price": "418 ₽",
+  "rating": 86.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493520/header.jpg?t=1773842359"
+ },
+ {
+  "appid": 1284210,
+  "name": "Guild Wars 2®",
+  "genres": [
+   "Приключение",
+   "RPG",
+   "MMO"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование",
+   "Фэнтези"
+  ],
+  "price": "Бесплатно",
+  "rating": 88.2,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284210/header.jpg?t=1791907845"
+ },
+ {
+  "appid": 3400930,
+  "name": "Guilty as Sock!",
+  "genres": [
+   "Симулятор",
+   "Казуальная"
+  ],
+  "modes": [
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "192 ₽",
+  "rating": 93.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3400930/header.jpg?t=1775754249"
+ },
+ {
+  "appid": 1145360,
+  "name": "Hades",
+  "genres": [
+   "Экшен",
+   "RPG",
+   "Инди",
+   "Рогалик"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Хардкорная"
+  ],
+  "price": "880 ₽",
+  "rating": 98.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg?t=1758127023"
+ },
+ {
+  "appid": 1145350,
+  "name": "Hades II",
+  "genres": [
+   "Экшен",
+   "RPG",
+   "Инди",
+   "Рогалик"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Хардкорная"
+  ],
+  "price": "1100 ₽",
+  "rating": 95.7,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/91ac334a2c137d08968ccc0bc474a02579602100/header.jpg?t=1779901265"
+ },
+ {
+  "appid": 553850,
+  "name": "HELLDIVERS™ 2",
+  "genres": [
+   "Экшен",
+   "Шутер"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Смешная",
+   "Открытый мир",
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "$39.99",
+  "rating": 74.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/99c6a0ff44e7460b1c501ea6feefc34129c91a44/header.jpg?t=1796723888"
+ },
+ {
+  "appid": 1289310,
+  "name": "Helltaker",
+  "genres": [
+   "Приключение",
+   "Инди",
+   "Головоломка"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Смешная"
+  ],
+  "price": "Бесплатно",
+  "rating": 97.7,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1289310/header.jpg?t=1620755466"
+ },
+ {
+  "appid": 367520,
+  "name": "Hollow Knight",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Инди",
+   "Платформер",
+   "Метроидвания"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Хардкорная",
+   "Исследование",
+   "Открытый мир"
+  ],
+  "price": "550 ₽",
+  "rating": 97.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684"
+ },
+ {
+  "appid": 4001890,
+  "name": "How to Fish",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Инди",
+   "Симулятор",
+   "Шутер",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [],
+  "price": "222 ₽",
+  "rating": null,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1792508550"
+ },
+ {
+  "appid": 477160,
+  "name": "Human Fall Flat",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Инди",
+   "Симулятор",
+   "Головоломка",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная",
+   "Открытый мир"
+  ],
+  "price": "665 ₽",
+  "rating": 94.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/477160/486fbddfc7e0cde5aea436e813f1b18ba1706b33/header_alt_assets_27_russian.jpg?t=1796319927"
+ },
+ {
+  "appid": 594650,
+  "name": "Hunt: Showdown 1896",
+  "genres": [
+   "Экшен",
+   "Хоррор",
+   "Шутер"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Хардкорная",
+   "Открытый мир",
+   "Зомби"
+  ],
+  "price": "487 ₽",
+  "rating": 74.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/1e6f264ef2f81aa8c323cb9deba1cc4764a52488/header_alt_assets_30.jpg?t=1797334767"
+ },
+ {
+  "appid": 590380,
+  "name": "Into the Breach",
+  "genres": [
+   "RPG",
+   "Инди",
+   "Симулятор",
+   "Стратегия",
+   "Головоломка",
+   "Рогалик"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Пиксельная графика",
+   "Научная фантастика"
+  ],
+  "price": "550 ₽",
+  "rating": 94.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/header.jpg?t=1755610784"
+ },
+ {
+  "appid": 1426210,
+  "name": "It Takes Two",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Головоломка"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование"
+  ],
+  "price": "Цена в Steam",
+  "rating": 95.7,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_russian.jpg?t=1796999535"
+ },
+ {
+  "appid": 341800,
+  "name": "Keep Talking and Nobody Explodes",
+  "genres": [
+   "Инди",
+   "Головоломка"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Смешная"
+  ],
+  "price": "550 ₽",
+  "rating": 97.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/341800/header.jpg?t=1699020889"
+ },
+ {
+  "appid": 232090,
+  "name": "Killing Floor 2",
+  "genres": [
+   "Экшен",
+   "Хоррор",
+   "Шутер"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Зомби"
+  ],
+  "price": "899 ₽",
+  "rating": 88.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/232090/header.jpg?t=1774538987"
+ },
+ {
+  "appid": 391720,
+  "name": "Layers of Fear (2016)",
+  "genres": [
+   "Приключение",
+   "Хоррор",
+   "Инди"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование",
+   "Детектив"
+  ],
+  "price": "$19.99",
+  "rating": 89.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391720/3897528239ffea908b58ba1e6cf704dfac661a30/header.jpg?t=1771008004"
+ },
+ {
+  "appid": 550,
+  "name": "Left 4 Dead 2",
+  "genres": [
+   "Экшен",
+   "Хоррор",
+   "Выживание",
+   "Шутер"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Зомби"
+  ],
+  "price": "445 ₽",
+  "rating": 97.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214"
+ },
+ {
+  "appid": 1966720,
+  "name": "Lethal Company",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Инди"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Смешная",
+   "Исследование",
+   "Научная фантастика"
+  ],
+  "price": "385 ₽",
+  "rating": 97.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966720/header.jpg?t=1775380053"
+ },
+ {
+  "appid": 3097560,
+  "name": "Liar's Bar",
+  "genres": [
+   "Инди",
+   "Симулятор",
+   "Стратегия",
+   "Шутер",
+   "Казуальная"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "280 ₽",
+  "rating": 89.2,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097560/054cf90dfb2e0de8bf595fcd2cfd1b6853bf2556/header.jpg?t=1794409990"
+ },
+ {
+  "appid": 424840,
+  "name": "Little Nightmares",
+  "genres": [
+   "Приключение",
+   "Хоррор",
+   "Инди",
+   "Головоломка"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Стелс"
+  ],
+  "price": "537 ₽",
+  "rating": 94.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/facf9a7a675c6d7f210d96d6b111caffe0386cd5/header.jpg?t=1773135169"
+ },
+ {
+  "appid": 860510,
+  "name": "Little Nightmares II",
+  "genres": [
+   "Приключение",
+   "Хоррор",
+   "Головоломка"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Стелс"
+  ],
+  "price": "709 ₽",
+  "rating": 92.7,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/header.jpg?t=1730127763"
+ },
+ {
+  "appid": 2767030,
+  "name": "Marvel Rivals",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Стратегия",
+   "Гонки",
+   "MMO",
+   "Казуальная"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Научная фантастика"
+  ],
+  "price": "Бесплатно",
+  "rating": 74.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207"
+ },
+ {
+  "appid": 1328670,
+  "name": "Mass Effect™ Legendary Edition",
+  "genres": [
+   "Экшен",
+   "RPG"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "$59.99",
+  "rating": 91.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg?t=1777395134"
+ },
+ {
+  "appid": 4704690,
+  "name": "MECCHA CHAMELEON",
+  "genres": [
+   "Казуальная"
+  ],
+  "modes": [
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная",
+   "Стелс"
+  ],
+  "price": "290 ₽",
+  "rating": null,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/163e2a742e5fb8e1f5d1e3a890da98f04ab809d4/header.jpg?t=1789464996"
+ },
+ {
+  "appid": 1250410,
+  "name": "Microsoft Flight Simulator (2020) 40th Anniversary Edition",
+  "genres": [
+   "Симулятор"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Открытый мир"
+  ],
+  "price": "$59.99",
+  "rating": 78.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250410/header.jpg?t=1795547411"
+ },
+ {
+  "appid": 582010,
+  "name": "Monster Hunter: World",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Хардкорная",
+   "Исследование",
+   "Открытый мир",
+   "Фэнтези"
+  ],
+  "price": "$7.79",
+  "rating": 89.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg?t=1791439347"
+ },
+ {
+  "appid": 606150,
+  "name": "Moonlighter",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Инди",
+   "Симулятор",
+   "Казуальная",
+   "Рогалик"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Исследование",
+   "Пиксельная графика",
+   "Фэнтези"
+  ],
+  "price": "Бесплатно",
+  "rating": 82.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606150/b6b0789b397ed98c8c5871dd2f99945a8fea0332/header.jpg?t=1796732654"
+ },
+ {
+  "appid": 1971870,
+  "name": "Mortal Kombat 1",
+  "genres": [
+   "Экшен",
+   "Файтинг"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Онлайн",
+   "PvP",
+   "Локально"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная"
+  ],
+  "price": "$49.99",
+  "rating": 74.7,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971870/header.jpg?t=1778795130"
+ },
+ {
+  "appid": 1641700,
+  "name": "Moving Out 2",
+  "genres": [
+   "Экшен",
+   "Инди",
+   "Симулятор",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [],
+  "price": "$29.99",
+  "rating": 80.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641700/header.jpg?t=1780480295"
+ },
+ {
+  "appid": 2963880,
+  "name": "Murky Divers",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Инди"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Смешная",
+   "Исследование",
+   "Научная фантастика",
+   "Детектив"
+  ],
+  "price": "560 ₽",
+  "rating": 89.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963880/582e04c544ef60fb5e3e35f0cdd8f7e8522393a0/header.jpg?t=1790774005"
+ },
+ {
+  "appid": 524220,
+  "name": "NieR:Automata™",
+  "genres": [
+   "Экшен",
+   "RPG"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Открытый мир",
+   "Научная фантастика"
+  ],
+  "price": "$39.99",
+  "rating": 88.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/524220/header.jpg?t=1796386144"
+ },
+ {
+  "appid": 1809540,
+  "name": "Nine Sols",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Инди",
+   "Платформер",
+   "Метроидвания"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Хардкорная",
+   "Научная фантастика"
+  ],
+  "price": "1100 ₽",
+  "rating": 94.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/header.jpg?t=1782464830"
+ },
+ {
+  "appid": 275850,
+  "name": "No Man's Sky",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Исследование",
+   "Открытый мир",
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "760 ₽",
+  "rating": 84.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header.jpg?t=1795617043"
+ },
+ {
+  "appid": 2139460,
+  "name": "Once Human",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Симулятор",
+   "Стратегия",
+   "Выживание",
+   "Гонки",
+   "Казуальная"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Исследование",
+   "Строительство",
+   "Открытый мир"
+  ],
+  "price": "Бесплатно",
+  "rating": null,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/8af850ebf637ea738add68231db67ce451b1fadf/header.jpg?t=1797302355"
+ },
+ {
+  "appid": 420530,
+  "name": "OneShot",
+  "genres": [
+   "Приключение",
+   "Инди",
+   "Головоломка",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование",
+   "Пиксельная графика"
+  ],
+  "price": "154 ₽",
+  "rating": 98.2,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/420530/header.jpg?t=1785326211"
+ },
+ {
+  "appid": 1335790,
+  "name": "Operation: Tango",
+  "genres": [
+   "Приключение",
+   "Головоломка",
+   "Казуальная"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Детектив"
+  ],
+  "price": "$4.99",
+  "rating": 86.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1335790/header.jpg?t=1762781027"
+ },
+ {
+  "appid": 1057090,
+  "name": "Ori and the Will of the Wisps",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Платформер",
+   "Метроидвания"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Хардкорная",
+   "Исследование",
+   "Открытый мир",
+   "Фэнтези"
+  ],
+  "price": "$29.99",
+  "rating": 96.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1057090/header.jpg?t=1759530749"
+ },
+ {
+  "appid": 753640,
+  "name": "Outer Wilds",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Головоломка"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование",
+   "Открытый мир",
+   "Научная фантастика",
+   "Детектив",
+   "Космос"
+  ],
+  "price": "1050 ₽",
+  "rating": 95.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/079ae4a7ff4b5875adc5c63c4c0b84e5a3e6966b/header.jpg?t=1785424341"
+ },
+ {
+  "appid": 238320,
+  "name": "Outlast",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Инди",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Хардкорная",
+   "Научная фантастика",
+   "Стелс"
+  ],
+  "price": "550 ₽",
+  "rating": 96.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/header.jpg?t=1666817106"
+ },
+ {
+  "appid": 728880,
+  "name": "Overcooked! 2",
+  "genres": [
+   "Экшен",
+   "Инди",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Смешная"
+  ],
+  "price": "$24.99",
+  "rating": 90.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/9305414f49b2f7aee7f7198dc507d6b66383fdd6/header.jpg?t=1789548883"
+ },
+ {
+  "appid": 2357570,
+  "name": "Overwatch®",
+  "genres": [
+   "Экшен",
+   "Шутер"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Научная фантастика"
+  ],
+  "price": "Бесплатно",
+  "rating": null,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/32426bd27ad8b76d17a19452ffb56f327a1b7fec/header_alt_assets_24.jpg?t=1796928729"
+ },
+ {
+  "appid": 457140,
+  "name": "Oxygen Not Included",
+  "genres": [
+   "Инди",
+   "Симулятор",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Исследование",
+   "Строительство",
+   "Открытый мир",
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "449 ₽",
+  "rating": 96.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/header.jpg?t=1795119151"
+ },
+ {
+  "appid": 967050,
+  "name": "Pacify",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Инди",
+   "Стратегия",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Исследование",
+   "Научная фантастика",
+   "Детектив"
+  ],
+  "price": "200 ₽",
+  "rating": 86.7,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/967050/24d904ac2a44db150c4155b5a04901c5b01750d8/header.jpg?t=1777775410"
+ },
+ {
+  "appid": 1623730,
+  "name": "Palworld",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Инди",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Исследование",
+   "Строительство",
+   "Открытый мир"
+  ],
+  "price": "770 ₽",
+  "rating": 94.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552"
+ },
+ {
+  "appid": 239030,
+  "name": "Papers, Please",
+  "genres": [
+   "Приключение",
+   "Инди",
+   "Симулятор",
+   "Головоломка"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Хардкорная",
+   "Пиксельная графика"
+  ],
+  "price": "385 ₽",
+  "rating": 97.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/header.jpg?t=1678266428"
+ },
+ {
+  "appid": 3527290,
+  "name": "PEAK",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Инди"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Смешная",
+   "Исследование"
+  ],
+  "price": "359 ₽",
+  "rating": null,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/31bac6b2eccf09b368f5e95ce510bae2baf3cfcd/header.jpg?t=1797261619"
+ },
+ {
+  "appid": 1687950,
+  "name": "Persona 5 Royal",
+  "genres": [
+   "RPG"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Сюжетная",
+   "Детектив",
+   "Стелс"
+  ],
+  "price": "$59.99",
+  "rating": 96.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/header.jpg?t=1783356822"
+ },
+ {
+  "appid": 739630,
+  "name": "Phasmophobia",
+  "genres": [
+   "Экшен",
+   "Хоррор",
+   "Инди"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Детектив"
+  ],
+  "price": "594 ₽",
+  "rating": 94.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/b43d958e243f086ae7c1903d17e30cc9edd0baaa/header_alt_assets_15.jpg?t=1796737201"
+ },
+ {
+  "appid": 787480,
+  "name": "Phoenix Wright: Ace Attorney Trilogy",
+  "genres": [
+   "Приключение",
+   "Головоломка",
+   "Визуальная новелла"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Сюжетная",
+   "Смешная",
+   "Детектив"
+  ],
+  "price": "$7.49",
+  "rating": 97.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/header.jpg?t=1768866317"
+ },
+ {
+  "appid": 1599600,
+  "name": "PlateUp!",
+  "genres": [
+   "Экшен",
+   "Инди",
+   "Стратегия",
+   "Казуальная",
+   "Рогалик"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Смешная",
+   "Строительство"
+  ],
+  "price": "650 ₽",
+  "rating": 94.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599600/fb43872161bed61b812c1875810f5a7b5f120ef9/header_alt_assets_21.jpg?t=1796928077"
+ },
+ {
+  "appid": 620,
+  "name": "Portal 2",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Головоломка",
+   "Платформер"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Смешная",
+   "Научная фантастика"
+  ],
+  "price": "445 ₽",
+  "rating": 98.7,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg?t=1790187113"
+ },
+ {
+  "appid": 1290000,
+  "name": "PowerWash Simulator",
+  "genres": [
+   "Инди",
+   "Симулятор",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Сюжетная",
+   "Расслабляющая",
+   "Смешная"
+  ],
+  "price": "1499 ₽",
+  "rating": 96.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1290000/header.jpg?t=1795772985"
+ },
+ {
+  "appid": 108600,
+  "name": "Project Zomboid",
+  "genres": [
+   "RPG",
+   "Инди",
+   "Симулятор",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Строительство",
+   "Открытый мир",
+   "Зомби"
+  ],
+  "price": "1050 ₽",
+  "rating": 94.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497"
+ },
+ {
+  "appid": 578080,
+  "name": "PUBG: BATTLEGROUNDS",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Выживание",
+   "Шутер"
+  ],
+  "modes": [
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Стелс"
+  ],
+  "price": "Бесплатно",
+  "rating": 60.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1796284799"
+ },
+ {
+  "appid": 880940,
+  "name": "Pummel Party",
+  "genres": [
+   "Экшен",
+   "Инди",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "550 ₽",
+  "rating": 88.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/880940/header.jpg?t=1725311353"
+ },
+ {
+  "appid": 3241660,
+  "name": "R.E.P.O.",
+  "genres": [
+   "Экшен",
+   "Хоррор",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Смешная",
+   "Исследование",
+   "Научная фантастика",
+   "Стелс"
+  ],
+  "price": "275 ₽",
+  "rating": 96.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897"
+ },
+ {
+  "appid": 648800,
+  "name": "Raft",
+  "genres": [
+   "Приключение",
+   "Инди",
+   "Симулятор",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Строительство",
+   "Открытый мир"
+  ],
+  "price": "855 ₽",
+  "rating": 93.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011"
+ },
+ {
+  "appid": 1174180,
+  "name": "Red Dead Redemption 2",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Шутер"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Открытый мир"
+  ],
+  "price": "$59.99",
+  "rating": 92.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961"
+ },
+ {
+  "appid": 883710,
+  "name": "Resident Evil 2",
+  "genres": [
+   "Экшен",
+   "Хоррор",
+   "Головоломка"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Хардкорная",
+   "Зомби"
+  ],
+  "price": "$7.99",
+  "rating": 97.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg?t=1779433152"
+ },
+ {
+  "appid": 2050650,
+  "name": "Resident Evil 4",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Сюжетная",
+   "Зомби"
+  ],
+  "price": "$9.99",
+  "rating": 97.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922"
+ },
+ {
+  "appid": 418370,
+  "name": "Resident Evil 7 Biohazard",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование",
+   "Зомби"
+  ],
+  "price": "$7.99",
+  "rating": 95.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/header.jpg?t=1778464947"
+ },
+ {
+  "appid": 1196590,
+  "name": "Resident Evil Village",
+  "genres": [
+   "Экшен",
+   "Хоррор"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Открытый мир",
+   "Зомби"
+  ],
+  "price": "$9.99",
+  "rating": 95.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg?t=1776927117"
+ },
+ {
+  "appid": 653530,
+  "name": "Return of the Obra Dinn",
+  "genres": [
+   "Приключение",
+   "Инди",
+   "Головоломка"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Хардкорная",
+   "Детектив"
+  ],
+  "price": "710 ₽",
+  "rating": 96.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/header.jpg?t=1686697594"
+ },
+ {
+  "appid": 294100,
+  "name": "RimWorld",
+  "genres": [
+   "Инди",
+   "Симулятор",
+   "Стратегия",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Строительство",
+   "Открытый мир",
+   "Научная фантастика"
+  ],
+  "price": "1099 ₽",
+  "rating": 97.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/76e0613b8197327299d5dbabb0a7fd7828a689a2/header.jpg?t=1782756789"
+ },
+ {
+  "appid": 252490,
+  "name": "Rust",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Инди",
+   "Выживание"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Строительство",
+   "Открытый мир"
+  ],
+  "price": "849 ₽",
+  "rating": 87.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981"
+ },
+ {
+  "appid": 526870,
+  "name": "Satisfactory",
+  "genres": [
+   "Приключение",
+   "Инди",
+   "Симулятор",
+   "Стратегия"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Исследование",
+   "Строительство",
+   "Открытый мир",
+   "Научная фантастика"
+  ],
+  "price": "910 ₽",
+  "rating": 97.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059"
+ },
+ {
+  "appid": 3402530,
+  "name": "Screen Cat",
+  "genres": [
+   "Инди",
+   "Симулятор",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Расслабляющая",
+   "Пиксельная графика"
+  ],
+  "price": "42 ₽",
+  "rating": 90.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402530/b50b61554d3092a35197e74ae9aa4d8239b4fd8d/header.jpg?t=1760978092"
+ },
+ {
+  "appid": 513710,
+  "name": "SCUM",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Инди",
+   "Выживание",
+   "MMO"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Открытый мир",
+   "Зомби"
+  ],
+  "price": "1000 ₽",
+  "rating": 74.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/513710/a33eb72f52841f591b296f78e46824d7aabb2c87/header.jpg?t=1794834746"
+ },
+ {
+  "appid": 1172620,
+  "name": "Sea of Thieves: 2026 Edition",
+  "genres": [
+   "Экшен",
+   "Приключение"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Смешная",
+   "Исследование",
+   "Открытый мир"
+  ],
+  "price": "$39.99",
+  "rating": 88.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680"
+ },
+ {
+  "appid": 814380,
+  "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+  "genres": [
+   "Экшен",
+   "Приключение"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Хардкорная",
+   "Открытый мир",
+   "Стелс"
+  ],
+  "price": "$59.99",
+  "rating": 95.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662"
+ },
+ {
+  "appid": 289070,
+  "name": "Sid Meier’s Civilization® VI",
+  "genres": [
+   "Стратегия"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Онлайн",
+   "PvP",
+   "Локально"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Строительство"
+  ],
+  "price": "$59.99",
+  "rating": 86.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg?t=1792718069"
+ },
+ {
+  "appid": 2124490,
+  "name": "SILENT HILL 2",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование"
+  ],
+  "price": "$69.99",
+  "rating": 94.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/header.jpg?t=1744248682"
+ },
+ {
+  "appid": 646570,
+  "name": "Slay the Spire",
+  "genres": [
+   "Инди",
+   "Стратегия",
+   "Рогалик"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Фэнтези"
+  ],
+  "price": "249 ₽",
+  "rating": 97.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/header.jpg?t=1774015376"
+ },
+ {
+  "appid": 282140,
+  "name": "SOMA",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Инди"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование",
+   "Научная фантастика",
+   "Детектив"
+  ],
+  "price": "220 ₽",
+  "rating": 95.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/header.jpg?t=1786607913"
+ },
+ {
+  "appid": 1326470,
+  "name": "Sons Of The Forest",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Инди",
+   "Симулятор",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Исследование",
+   "Строительство",
+   "Открытый мир"
+  ],
+  "price": "1100 ₽",
+  "rating": 88.7,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856"
+ },
+ {
+  "appid": 2001120,
+  "name": "Split Fiction",
+  "genres": [
+   "Экшен",
+   "Приключение"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "Локально"
+  ],
+  "tags": [
+   "Сюжетная",
+   "Смешная",
+   "Фэнтези",
+   "Научная фантастика"
+  ],
+  "price": "$49.99",
+  "rating": 97.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567"
+ },
+ {
+  "appid": 413150,
+  "name": "Stardew Valley",
+  "genres": [
+   "RPG",
+   "Инди",
+   "Симулятор"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Расслабляющая",
+   "Строительство",
+   "Открытый мир",
+   "Пиксельная графика"
+  ],
+  "price": "299 ₽",
+  "rating": 98.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168"
+ },
+ {
+  "appid": 412830,
+  "name": "STEINS;GATE",
+  "genres": [
+   "Приключение",
+   "Визуальная новелла"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Научная фантастика",
+   "Детектив"
+  ],
+  "price": "1035 ₽",
+  "rating": 97.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412830/header.jpg?t=1715703398"
+ },
+ {
+  "appid": 281990,
+  "name": "Stellaris",
+  "genres": [
+   "Симулятор",
+   "Стратегия"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP",
+   "Локально"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Исследование",
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "3049 ₽",
+  "rating": 85.2,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/header.jpg?t=1796641421"
+ },
+ {
+  "appid": 1364780,
+  "name": "Street Fighter™ 6",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Файтинг"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Онлайн",
+   "PvP",
+   "Локально"
+  ],
+  "tags": [
+   "Открытый мир"
+  ],
+  "price": "$19.99",
+  "rating": 80.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg?t=1796962430"
+ },
+ {
+  "appid": 286160,
+  "name": "Tabletop Simulator",
+  "genres": [
+   "RPG",
+   "Инди",
+   "Симулятор",
+   "Стратегия",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "710 ₽",
+  "rating": 95.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/3c372d9d8ae9289bec354579ef1e4d98b39822fe/header.jpg?t=1797292067"
+ },
+ {
+  "appid": 440,
+  "name": "Team Fortress 2",
+  "genres": [
+   "Экшен",
+   "Шутер"
+  ],
+  "modes": [
+   "Онлайн"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "Бесплатно",
+  "rating": 91.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372"
+ },
+ {
+  "appid": 1778820,
+  "name": "TEKKEN 8",
+  "genres": [
+   "Экшен",
+   "Файтинг"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Хардкорная"
+  ],
+  "price": "1709 ₽",
+  "rating": 56.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/bb40124a525d6146a7c1ee4848bf3a14aa716224/header.jpg?t=1794438159"
+ },
+ {
+  "appid": 105600,
+  "name": "Terraria",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Инди",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Исследование",
+   "Строительство",
+   "Открытый мир",
+   "Пиксельная графика"
+  ],
+  "price": "385 ₽",
+  "rating": 97.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1792530636"
+ },
+ {
+  "appid": 250900,
+  "name": "The Binding of Isaac: Rebirth",
+  "genres": [
+   "Экшен",
+   "Инди",
+   "Рогалик"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Хардкорная",
+   "Пиксельная графика"
+  ],
+  "price": "449 ₽",
+  "rating": 96.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg?t=1731977365"
+ },
+ {
+  "appid": 1544020,
+  "name": "The Callisto Protocol™",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Шутер"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Сюжетная",
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "1900 ₽",
+  "rating": 66.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1544020/header.jpg?t=1760331403"
+ },
+ {
+  "appid": 1677770,
+  "name": "The Case of the Golden Idol",
+  "genres": [
+   "Приключение",
+   "Инди",
+   "Головоломка"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование",
+   "Пиксельная графика",
+   "Детектив"
+  ],
+  "price": "435 ₽",
+  "rating": 98.2,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677770/71f6989b1a20b121d7ad64e1191fb65a9520c498/header.jpg?t=1796664144"
+ },
+ {
+  "appid": 489830,
+  "name": "The Elder Scrolls V: Skyrim Special Edition",
+  "genres": [
+   "Приключение",
+   "RPG"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Открытый мир",
+   "Фэнтези",
+   "Стелс"
+  ],
+  "price": "$39.99",
+  "rating": 94.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg?t=1786648247"
+ },
+ {
+  "appid": 306130,
+  "name": "The Elder Scrolls® Online",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "MMO"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование",
+   "Открытый мир",
+   "Фэнтези"
+  ],
+  "price": "$19.99",
+  "rating": 82.2,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306130/786e3fad22ed71dd78ad2f2ae7e41daa62ba2904/header.jpg?t=1792607369"
+ },
+ {
+  "appid": 268050,
+  "name": "The Evil Within",
+  "genres": [
+   "Экшен",
+   "Хоррор",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Хардкорная",
+   "Открытый мир",
+   "Стелс",
+   "Зомби"
+  ],
+  "price": "$19.99",
+  "rating": 84.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/header.jpg?t=1750783780"
+ },
+ {
+  "appid": 601430,
+  "name": "The Evil Within 2",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Открытый мир",
+   "Стелс",
+   "Зомби"
+  ],
+  "price": "$39.99",
+  "rating": 91.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/601430/header.jpg?t=1750783701"
+ },
+ {
+  "appid": 2073850,
+  "name": "THE FINALS",
+  "genres": [
+   "Экшен",
+   "Шутер"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная"
+  ],
+  "price": "Бесплатно",
+  "rating": null,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1796896659"
+ },
+ {
+  "appid": 242760,
+  "name": "The Forest",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Инди",
+   "Симулятор",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Исследование",
+   "Строительство",
+   "Открытый мир",
+   "Зомби"
+  ],
+  "price": "435 ₽",
+  "rating": 95.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/header.jpg?t=1699381053"
+ },
+ {
+  "appid": 331670,
+  "name": "The Jackbox Party Pack",
+  "genres": [
+   "Инди",
+   "Стратегия",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "880 ₽",
+  "rating": 90.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/331670/header.jpg?t=1728584088"
+ },
+ {
+  "appid": 397460,
+  "name": "The Jackbox Party Pack 2",
+  "genres": [
+   "Инди",
+   "Стратегия",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "880 ₽",
+  "rating": 95.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397460/header.jpg?t=1781104290"
+ },
+ {
+  "appid": 434170,
+  "name": "The Jackbox Party Pack 3",
+  "genres": [
+   "Инди",
+   "Стратегия",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "880 ₽",
+  "rating": 96.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/434170/header.jpg?t=1728584278"
+ },
+ {
+  "appid": 610180,
+  "name": "The Jackbox Party Pack 4",
+  "genres": [
+   "Инди",
+   "Стратегия",
+   "Казуальная"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "880 ₽",
+  "rating": 94.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610180/header.jpg?t=1728584458"
+ },
+ {
+  "appid": 1304930,
+  "name": "The Outlast Trials",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Инди"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Стелс"
+  ],
+  "price": "390 ₽",
+  "rating": 92.5,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/5db73c4b8d5c7095b112804e20ed08bfb070adfd/header_alt_assets_5.jpg?t=1796927319"
+ },
+ {
+  "appid": 1577120,
+  "name": "The Quarry",
+  "genres": [
+   "Приключение",
+   "Хоррор"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Сюжетная"
+  ],
+  "price": "Цена в Steam",
+  "rating": 83.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1577120/header.jpg?t=1730303267"
+ },
+ {
+  "appid": 1222670,
+  "name": "The Sims™ 4",
+  "genres": [
+   "Приключение",
+   "Симулятор",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Расслабляющая",
+   "Смешная",
+   "Строительство",
+   "Фэнтези"
+  ],
+  "price": "Бесплатно",
+  "rating": 86.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1796320862"
+ },
+ {
+  "appid": 1703340,
+  "name": "The Stanley Parable: Ultra Deluxe",
+  "genres": [
+   "Приключение",
+   "Хоррор",
+   "Инди",
+   "Казуальная"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Смешная",
+   "Исследование",
+   "Детектив"
+  ],
+  "price": "232 ₽",
+  "rating": 94.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1703340/header.jpg?t=1712065263"
+ },
+ {
+  "appid": 292030,
+  "name": "The Witcher 3: Wild Hunt — Remastered",
+  "genres": [
+   "Приключение",
+   "RPG"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Открытый мир",
+   "Фэнтези"
+  ],
+  "price": "$49.99",
+  "rating": 96.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg?t=1797005586"
+ },
+ {
+  "appid": 1142710,
+  "name": "Total War: WARHAMMER III",
+  "genres": [
+   "Экшен",
+   "Стратегия"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Фэнтези"
+  ],
+  "price": "$59.99",
+  "rating": 72.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/header.jpg?t=1795791045"
+ },
+ {
+  "appid": 1147860,
+  "name": "UFO 50",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Инди",
+   "Стратегия"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Пиксельная графика"
+  ],
+  "price": "880 ₽",
+  "rating": 95.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147860/header.jpg?t=1776264051"
+ },
+ {
+  "appid": 386940,
+  "name": "Ultimate Chicken Horse",
+  "genres": [
+   "Экшен",
+   "Инди",
+   "Платформер",
+   "Казуальная"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "549 ₽",
+  "rating": 95.9,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/386940/header.jpg?t=1765298731"
+ },
+ {
+  "appid": 391540,
+  "name": "Undertale",
+  "genres": [
+   "RPG",
+   "Инди"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Сюжетная",
+   "Смешная",
+   "Пиксельная графика"
+  ],
+  "price": "49 ₽",
+  "rating": 96.6,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg?t=1757349115"
+ },
+ {
+  "appid": 2172010,
+  "name": "Until Dawn™",
+  "genres": [
+   "Приключение",
+   "Хоррор"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование",
+   "Детектив"
+  ],
+  "price": "$59.99",
+  "rating": 80.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2172010/header.jpg?t=1750959555"
+ },
+ {
+  "appid": 837470,
+  "name": "Untitled Goose Game",
+  "genres": [
+   "Экшен",
+   "Инди",
+   "Головоломка"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Смешная",
+   "Стелс"
+  ],
+  "price": "799 ₽",
+  "rating": 95.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837470/header.jpg?t=1699052664"
+ },
+ {
+  "appid": 1604030,
+  "name": "V Rising",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP",
+   "Локально"
+  ],
+  "tags": [
+   "Исследование",
+   "Строительство",
+   "Открытый мир"
+  ],
+  "price": "1200 ₽",
+  "rating": 89.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/be49834ab147ad22ba17005fb847c93917d18b97/header.jpg?t=1793181016"
+ },
+ {
+  "appid": 447530,
+  "name": "VA-11 Hall-A: Cyberpunk Bartender Action",
+  "genres": [
+   "Приключение",
+   "Инди",
+   "Симулятор",
+   "Казуальная",
+   "Визуальная новелла"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Сюжетная",
+   "Смешная",
+   "Пиксельная графика",
+   "Научная фантастика"
+  ],
+  "price": "349 ₽",
+  "rating": 97.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447530/header.jpg?t=1730740610"
+ },
+ {
+  "appid": 892970,
+  "name": "Valheim",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "RPG",
+   "Инди",
+   "Выживание"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Хардкорная",
+   "Исследование",
+   "Строительство",
+   "Открытый мир"
+  ],
+  "price": "1299 ₽",
+  "rating": 93.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/df65cafab20dae97a243c7cc988e8bf959e4b906/header.jpg?t=1791544831"
+ },
+ {
+  "appid": 1794680,
+  "name": "Vampire Survivors",
+  "genres": [
+   "Экшен",
+   "RPG",
+   "Инди",
+   "Казуальная",
+   "Рогалик"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Пиксельная графика"
+  ],
+  "price": "150 ₽",
+  "rating": 98.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1794307910"
+ },
+ {
+  "appid": 594330,
+  "name": "Visage",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Инди",
+   "Симулятор"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование"
+  ],
+  "price": "619 ₽",
+  "rating": 84.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594330/header.jpg?t=1796153987"
+ },
+ {
+  "appid": 236390,
+  "name": "War Thunder",
+  "genres": [
+   "Экшен",
+   "Симулятор"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [],
+  "price": "Бесплатно",
+  "rating": 71.3,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/09150b32d79fc827c2d24bc7ee200748a3c1e43e/header.jpg?t=1795793702"
+ },
+ {
+  "appid": 230410,
+  "name": "Warframe",
+  "genres": [
+   "Экшен",
+   "RPG",
+   "MMO"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Научная фантастика",
+   "Космос"
+  ],
+  "price": "Бесплатно",
+  "rating": 87.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151"
+ },
+ {
+  "appid": 1361210,
+  "name": "Warhammer 40,000: Darktide",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "RPG",
+   "Шутер"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Зомби"
+  ],
+  "price": "2749 ₽",
+  "rating": 72.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/5f65f86cf71805c870eba0d73e27dd56bcb250aa/header_alt_assets_22_russian.jpg?t=1796672718"
+ },
+ {
+  "appid": 552500,
+  "name": "Warhammer: Vermintide 2",
+  "genres": [
+   "Экшен",
+   "RPG",
+   "Инди"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Фэнтези"
+  ],
+  "price": "1499 ₽",
+  "rating": 84.7,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552500/d82d41d91f84794b7bf44ef4e35df13640a1ef55/header.jpg?t=1796740737"
+ },
+ {
+  "appid": 582500,
+  "name": "We Were Here",
+  "genres": [
+   "Экшен",
+   "Приключение",
+   "Хоррор",
+   "Инди",
+   "Головоломка"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Исследование",
+   "Детектив"
+  ],
+  "price": "Бесплатно",
+  "rating": 89.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582500/header.jpg?t=1792410832"
+ },
+ {
+  "appid": 501300,
+  "name": "What Remains of Edith Finch",
+  "genres": [
+   "Приключение",
+   "Инди"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Атмосферная",
+   "Сюжетная",
+   "Исследование",
+   "Детектив"
+  ],
+  "price": "850 ₽",
+  "rating": 95.4,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/header.jpg?t=1785424558"
+ },
+ {
+  "appid": 2752710,
+  "name": "WHAT THE PAK?!",
+  "genres": [
+   "Экшен",
+   "Инди",
+   "Казуальная"
+  ],
+  "modes": [
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [
+   "Смешная"
+  ],
+  "price": "240 ₽",
+  "rating": 89.1,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2752710/80ab616e80fa566471fd368f06da73a2d735ee3d/header.jpg?t=1780504729"
+ },
+ {
+  "appid": 552990,
+  "name": "World of Warships",
+  "genres": [
+   "Экшен",
+   "RPG",
+   "Симулятор",
+   "Стратегия",
+   "Спорт",
+   "MMO",
+   "Казуальная"
+  ],
+  "modes": [
+   "Кооператив",
+   "Онлайн",
+   "PvP"
+  ],
+  "tags": [],
+  "price": "Бесплатно",
+  "rating": 77.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/ff9ff26d35b84845cf97e2d1a8b6d3f7353811e0/header.jpg?t=1796842849"
+ },
+ {
+  "appid": 268500,
+  "name": "XCOM® 2",
+  "genres": [
+   "RPG",
+   "Стратегия"
+  ],
+  "modes": [
+   "Для одного игрока"
+  ],
+  "tags": [
+   "Научная фантастика"
+  ],
+  "price": "Цена в Steam",
+  "rating": 85.0,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/header.jpg?t=1772813016"
+ },
+ {
+  "appid": 3834090,
+  "name": "YAPYAP",
+  "genres": [
+   "Экшен",
+   "Хоррор"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Кооператив",
+   "Онлайн"
+  ],
+  "tags": [
+   "Смешная",
+   "Исследование",
+   "Фэнтези",
+   "Стелс"
+  ],
+  "price": "385 ₽",
+  "rating": null,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834090/399b7aa5bd9ea359e6d77cec3032758ea27c597b/header.jpg?t=1787811589"
+ },
+ {
+  "appid": 2212330,
+  "name": "Your Only Move Is HUSTLE",
+  "genres": [
+   "Экшен",
+   "Инди",
+   "Симулятор",
+   "Стратегия",
+   "Файтинг"
+  ],
+  "modes": [
+   "Для одного игрока",
+   "Онлайн",
+   "PvP",
+   "Локально"
+  ],
+  "tags": [
+   "Пиксельная графика"
+  ],
+  "price": "269 ₽",
+  "rating": 96.8,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2212330/header.jpg?t=1702425086"
+ }
+]

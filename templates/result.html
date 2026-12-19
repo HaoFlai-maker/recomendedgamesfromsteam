@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+
+{% block title %}Результат подбора — GameMatch{% endblock %}
+
+{% block content %}
+<div class="result-head">
+    <h1>Результат подбора</h1>
+    <div class="selected">
+        <span class="hint">Вы выбрали:</span>
+        {% for value in result.selected %}
+            <span class="chip">{{ value }}</span>
+        {% endfor %}
+        <span class="hint">· найдено {{ result.total }}</span>
+    </div>
+</div>
+
+{% set top = result.top %}
+{% set game = top.game %}
+
+<section class="card">
+    <div class="top-game">
+        <img src="{{ game.image }}" alt="{{ game.name }}">
+        <div class="top-info">
+            {% if top.owned %}
+                <span class="badge owned">У вас уже есть</span>
+            {% else %}
+                <span class="badge buy">Нужно купить</span>
+            {% endif %}
+
+            <h2>{{ game.name }}</h2>
+            <p class="hint">
+                {{ game.genres|join(', ') }}
+                {% if game.modes %} · {{ game.modes|join(', ') }}{% endif %}
+            </p>
+            {% if game.rating %}
+                <p class="rating">Рейтинг Steam: {{ game.rating|round|int }}%</p>
+            {% endif %}
+
+            <p>Совпало {{ top.score }} из {{ result.selected_count }} пожеланий:</p>
+            <div class="selected">
+                {% for value in top.matched %}
+                    <span class="chip">{{ value }}</span>
+                {% endfor %}
+            </div>
+
+            {% if top.owned %}
+                <p>Эта игра уже есть в вашей библиотеке — покупать её не нужно.</p>
+                <div class="actions">
+                    <a class="button" href="steam://run/{{ game.appid }}">Запустить в Steam</a>
+                    <a class="button gray" href="https://store.steampowered.com/app/{{ game.appid }}/" target="_blank">Страница в Steam</a>
+                </div>
+            {% else %}
+                <p>Подходящей игры в библиотеке не нашлось, поэтому предлагаем купить.</p>
+                <p class="price">{{ game.price }}</p>
+                <div class="actions">
+                    <a class="button" href="https://store.steampowered.com/app/{{ game.appid }}/" target="_blank">Купить в Steam</a>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</section>
+
+{% if result.others %}
+<section class="card">
+    <h2>Другие подходящие игры</h2>
+    <div class="games">
+        {% for item in result.others %}
+            {% set other = item.game %}
+            <div class="game">
+                <img src="{{ other.image }}" alt="{{ other.name }}">
+                <div class="game-body">
+                    {% if item.owned %}
+                        <span class="badge owned">У вас есть</span>
+                    {% else %}
+                        <span class="badge buy">Можно купить</span>
+                    {% endif %}
+                    <h3>{{ other.name }}</h3>
+                    <p>{{ other.genres|join(', ') }}</p>
+                    <p>Совпало: {{ item.score }} из {{ result.selected_count }}</p>
+                    {% if not item.owned %}
+                        <p class="price">{{ other.price }}</p>
+                    {% endif %}
+                    <div class="actions">
+                        {% if item.owned %}
+                            <a class="button small" href="steam://run/{{ other.appid }}">Запустить</a>
+                        {% else %}
+                            <a class="button small" href="https://store.steampowered.com/app/{{ other.appid }}/" target="_blank">Купить</a>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+</section>
+{% endif %}
+
+<p><a href="{{ url_for('index') }}">← Изменить запрос</a></p>
+{% endblock %}

@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card">
+    <h2>1. Подключите библиотеку Steam</h2>
+
+    {% if profile %}
+        <div class="profile">
+            {% if profile.avatar %}
+                <img src="{{ profile.avatar }}" alt="Аватар">
+            {% endif %}
+            <div class="grow">
+                <strong>{{ profile.name }}</strong>
+                {% if profile.steam_id == "demo" %}<span class="badge demo">демо</span>{% endif %}
+                <br>
+                <span class="hint">В библиотеке {{ owned_total }} игр, из них в каталоге — {{ owned_count }}</span>
+            </div>
+            <a class="button gray small" href="{{ url_for('logout') }}">Отключить</a>
+        </div>
+    {% else %}
+        <form class="connect-row" action="{{ url_for('connect') }}" method="post">
+            <input type="text"
+                   name="steam_input"
+                   placeholder="SteamID64 или ссылка на профиль"
+                   required>
+            <button class="button" type="submit">Подключить</button>
+        </form>
+        <p class="hint">
+            Нужен публичный профиль. Можно вставить ссылку вида
+            <code>steamcommunity.com/profiles/7656119...</code> или 17 цифр SteamID64.
+        </p>
+        <p><a class="button gray small" href="{{ url_for('demo') }}">Открыть демо-библиотеку</a></p>
+    {% endif %}
+
+    {% if not has_key %}
+        <div class="notice">
+            Сейчас в файле <code>.env</code> не указан <code>STEAM_API_KEY</code>,
+            поэтому подключить чужой Steam ID не получится. Демо работает и без ключа.
+        </div>
+    {% endif %}
+</section>
+
+<section class="card">
+    <h2>2. Что хочется сыграть?</h2>
+
+    {% if profile %}
+        <form action="{{ url_for('result') }}" method="get">
+            <div class="form-row">
+                <label>Жанр
+                    <select name="genre">
+                        <option value="">Любой</option>
+                        {% for genre in genres %}
+                            <option value="{{ genre }}">{{ genre }}</option>
+                        {% endfor %}
+                    </select>
+                </label>
+                <label>Режим игры
+                    <select name="mode">
+                        <option value="">Любой</option>
+                        {% for mode in modes %}
+                            <option value="{{ mode }}">{{ mode }}</option>
+                        {% endfor %}
+                    </select>
+                </label>
+                <label>Настроение
+                    <select name="tag">
+                        <option value="">Любое</option>
+                        {% for tag in tags %}
+                            <option value="{{ tag }}">{{ tag }}</option>
+                        {% endfor %}
+                    </select>
+                </label>
+            </div>
+            <button class="button" type="submit">Подобрать игру</button>
+        </form>
+    {% else %}
+        <p class="hint">Сначала подключите Steam ID или откройте демо-библиотеку.</p>
+    {% endif %}
+</section>
+
+<section class="card">
+    <h2>Как это работает</h2>
+    <ol>
+        <li>Сайт получает список игр из публичного профиля Steam.</li>
+        <li>Вы выбираете жанр, режим и настроение.</li>
+        <li>Сначала сайт ищет подходящую игру среди ваших. Если её нет — предлагает купить.</li>
+    </ol>
+    <p class="hint">В каталоге {{ game_count }} игр.</p>
+</section>
+
+{% if history %}
+<section class="card">
+    <h2>Последние запросы</h2>
+    <ul class="history">
+        {% for item in history %}
+            <li>
+                <strong>{{ item.top_game }}</strong>
+                <span class="hint">
+                    — {{ [item.genre, item.mode, item.tag]|select|join(', ') }}
+                    · {{ item.created_at }}
+                </span>
+            </li>
+        {% endfor %}
+    </ul>
+</section>
+{% endif %}
+{% endblock %}
